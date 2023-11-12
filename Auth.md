@@ -2,5 +2,5 @@
 ## Login
 ### POST: `/api/auth/login`
 * body:
-* * username: Usuario
+  * username: Usuario
 ***
