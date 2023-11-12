@@ -3,10 +3,10 @@
 
 ### POST: `/api/auth/login`
 * **body**:
-  * _**username**__*_: Nombre de usuario (nickname). 
-  * _**password**__*_: Contraseña del usuario.
+  * _**username**_*: Nombre de usuario (nickname). 
+  * _**password**_*: Contraseña del usuario.
 * **headers**:
-  * **Content-Type: application/json**_*_
+  * **Content-Type: application/json***
 * **response**:
   * _**Contraseña u Usuario incorrectos**_: Status 203, con `message` de error.
   * _**Sesión correcta**_: Status 200 (OK), con `token` como propiedad de JSON.
@@ -14,13 +14,13 @@
 
 ### POST: `/api/auth/register`
 * **body**:
-  * _**username**__*_: Nombre de usuario (nickname). 
-  * _**email**__*_: Email del usuario.
-  * _**name**__*_: Nombre físico del usuario.
-  * _**password**__*_: Contraseña del usuario.
+  * _**username**_*: Nombre de usuario (nickname). 
+  * _**email**_*: Email del usuario.
+  * _**name**_*: Nombre físico del usuario.
+  * _**password**_*: Contraseña del usuario.
   * _**pfp**_: URL de foto de perfil del usuario.
 * **headers**:
-  * **Content-Type: application/json**_*_
+  * **Content-Type: application/json***
 * **response**:
   * _**Usuario ya tomado**_: Status 200, con `error: true` y `message` de error.
   * _**Email ya tomado**_: Status 200, con `error: true` y `message` de error.
