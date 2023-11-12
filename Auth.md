@@ -1,1 +1,6 @@
-This will be Auth docs.
+# Backend
+## Login
+### POST: `/api/auth/login`
+* body:
+> username: Usuario
+***
