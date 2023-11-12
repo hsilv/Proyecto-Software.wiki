@@ -1,3 +1,4 @@
+***
 # Backend
 ## Login
 
@@ -13,6 +14,7 @@ Request POST para intento de inicio de sesión.
   * _**Sesión correcta**_: Status 200 (OK), con `token` como propiedad de JSON.
   * _**Error de Servidor**_: Status 500 (Internal Server Error), con propiedad `error: true` y `message` del error en el JSON de respuesta.
 
+## Registro
 ### POST: `/api/auth/register`
 Request POST para intento de registro o creación de un nuevo usuario.
 * **body**:
@@ -31,6 +33,7 @@ Request POST para intento de registro o creación de un nuevo usuario.
   * _**Error de servidor**_: Status 500 (Internal Server Error), con `error: true` y `message` de error en el JSON de respuesta.
   * _**Registro Exitoso**_: Status 201, con `error: false` y `message` que indica que el usuario se creó con éxito.
 
+## Verificación de sesión y datos de sesión
 ### POST: `/api/auth/check`
 Request POST para chequear la validez y expiración de una sesión.
 * **body**:
@@ -77,3 +80,4 @@ Contexto que se propaga por toda la aplicación, contiene información de la ses
 Este contexto fue creado con el fin de evitar inconsistencias en la sesión de la aplicación, o que existan múltiples sesiones activas.
 
 La forma de uso es **{propiedades} = useContext(SessionContext)**
+***
